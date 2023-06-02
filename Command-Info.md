@@ -20,6 +20,6 @@
 | /cm revive \<character_uuid> | Commands will revive a targeted character after they have died | ❌ | ✔️ |
 | /cm delete \<character_uuid> | Command will permanently remove the targeted character from the character reference registry and will be deleted from the server forever | ❌ | ✔️ |
 | /cm known list | Command lists all the given known characters for the client using the command | N/A | N/A |
-| /cm known add \<info_level> \<player\|character_uuid> \<player\|character_uuid> | Command adds a given character either via the player link to their character or a character uuid to another characters known character list at the selected info level | ❌ | ✔️ |
-| /cm known remove \<player\|character_uuid> \<player\|character_uuid> | Command removes a given character either via the player link to their character or a character uuid to another characters known character list | ❌ | ✔️ |
+| /cm known add \<info_level> \<player\|character_uuid> \<player\|character_uuid> | Command adds a given Character via the used selection method to the selected target character(s) with the given info level | ❌ | ✔️ |
+| /cm known remove \<player\|character_uuid> \<player\|character_uuid> | Command removes a given Character via the used selection method from the selected target character(s) | ❌ | ✔️ |
 
