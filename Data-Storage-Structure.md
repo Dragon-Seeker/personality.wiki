@@ -30,5 +30,5 @@ This JSON file contains all the base information about a given Character and som
 |`"biography"`| The Biography of the given Character | String |
 |`"ageOffset"`| The Starting ageOffset given to characters on creation | Integer |
 |`"created"`| The creation time and data represented in milliseconds | Long |
-|'"playtimeOffset"`| **[WIP]** | Integer |
-|'"knownCharacters"'| **[WIP]**: Map containing all known Characters | Custom |
+|`"totalPlaytime"`| Total amount of playtime that has been incurred by this Character | Integer |
+|`"knownCharacters"`| Map containing all known Characters of the given Character | Map<String, KnownCharacter> |
