@@ -24,7 +24,6 @@ This JSON file contains all the base information about a given Character and som
 |`"uuid"`| The characters UUID that was generated on initial character creation | String
 |`"playerUUID"`| The UUID for the given player who created the character | String
 |`"name"`| The name of the given Character  | String
-|`"aliases"`| **[WIP]**: A array of aliases that the character has made and given to other characters| String[]|
 |`"gender"`| The Gender of the given Character | String |
 |`"description"`| The Physical Description of the given character | String |
 |`"biography"`| The Biography of the given Character | String |
@@ -32,3 +31,13 @@ This JSON file contains all the base information about a given Character and som
 |`"created"`| The creation time and data represented in milliseconds | Long |
 |`"totalPlaytime"`| Total amount of playtime that has been incurred by this Character | Integer |
 |`"knownCharacters"`| Map containing all known Characters of the given Character | Map<String, KnownCharacter> |
+
+### Known Character Data
+The the JSON data of `"knownCharacters"` is broken down by the table below of values that can be found stored within:
+| JSON Key | Description | Value Type |
+|--|--|--|
+|`"ownerCharacterUUID"`| The given Owner of the Known Character as a UUID | String |
+|`"wrappedCharacterUUID"`| The given Wrapped Character as a UUID | String |
+|`"level"`| The given info level of the Character being wrapped provided to the Owner | InfoLevel |
+|`"dateOfDiscovery"`| The Date and time in which this Character was discovered | |
+
