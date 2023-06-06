@@ -39,5 +39,5 @@ The the JSON data of `"knownCharacters"` is broken down by the table below of va
 |`"ownerCharacterUUID"`| The given Owner of the Known Character as a UUID | String |
 |`"wrappedCharacterUUID"`| The given Wrapped Character as a UUID | String |
 |`"level"`| The given info level of the Character being wrapped provided to the Owner | InfoLevel |
-|`"dateOfDiscovery"`| The Date and time in which this Character was discovered | |
+|`"dateOfDiscovery"`| The Date and time in which this Character was discovered | LocalDateTime |
 
