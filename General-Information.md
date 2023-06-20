@@ -7,7 +7,7 @@ Your character will age no matter if you are online or offline meaning you are l
 Though one of the biggest impacts is certain aging-based mechanics that will give you various upsides and downsides to consider when you go thru your character's life:
 
 ### Aging Mechanics Table
-| Label | Description | Age Range |
+| Label | Description | Age Range sssssssssssssssss |
 |--|--|--|
 | Faster Exhaustion | With the effects below, younger characters will heal faster but means that they will get quite hungry really fast | 17 -> 24 |
 | Faster Healing | This effect will reduce the time required for healing allowing the character to heal at a fast rate | 17 -> 24 |
