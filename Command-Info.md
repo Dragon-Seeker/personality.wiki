@@ -1,3 +1,9 @@
+## Command Restriction System
+
+Currently, the below Personality Commands are restricted based on the mods config Moderation and Administration Whitelist. This allows for the server owner to control who has access to the following commands allowing for better control over very powerful commands within the personality. These settings can be found within the config window and/or the config file. 
+
+Note: Anyone with Operator Level 4 will have access to all the given commands below without having Mod or Admin Perms
+
 ## Personality Commands Section
 | Command | Description | Mod | Admin |
 |-|-|:-:|:-:|
